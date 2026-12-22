@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para esquecidos</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        html, body{
+            position: relative;
+            background-color: white;
+        }
+
+        #lembrar{
+            position: relative;
+            top: 50%;
+            left: 50%;
+
+            transform: translate(-50%, -50%);
+        }
+
+        #lembrar > h1{
+            text-align: center;
+        }
+
+        #lembrar > #veio{
+            height: 352px;
+            width: 300px;
+            background: black url(imagens/memoria.png);
+            background-size: cover;
+            margin: auto;
+        }
+
+        #lembrar > a{
+            display: block;
+            text-align: center;
+            font-size: smaller;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="lembrar">
+        <h1>Lembre-se</h1>
+        <div id="veio"></div>
+        <a href="index.html">voltar</a>
+    </div>
+</body>
+</html>
